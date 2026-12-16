@@ -11,7 +11,7 @@ Turn your CORSAIR XENEON EDGE into a personal touchscreen dashboard for macOS. B
 - Design your own dashboards with 21 customisable widgets
 - Control music playback and use EdgeD Cast to control YouTube in Safari or Chrome
 - Monitor your Mac’s performance
-- Create custom buttons and actions
+- Build your own touchscreen alternative to Stream Deck or Loupedeck with custom buttons, shortcuts and macros
 - Use built-in touch support after granting Input Monitoring and Accessibility permissions to EdgeD Agent
 
 **[Explore interactive demos and all features →](https://gutmann.app/en/edged/)** · [EdgeD auf Deutsch](https://gutmann.app/edged/)
