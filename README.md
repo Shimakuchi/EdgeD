@@ -1,14 +1,23 @@
 # EdgeD for CORSAIR XENEON EDGE
 
-EdgeD is an independent dashboard app for the CORSAIR XENEON EDGE on macOS. You can place a clock next to your music controls, resize widgets, and design your own buttons.
+**Your display. Your dashboard. On your Mac.**
+
+Turn your CORSAIR XENEON EDGE into a personal touchscreen dashboard for macOS. Bring your calendar, music, system information and favourite actions together in one place.
+
+![Two EdgeD dashboards in dark and light themes showing a focus timer, system metrics, a calendar and music controls](assets/edged.png)
+
+## What you can do
+
+- Design your own dashboards with 21 customisable widgets
+- Control music playback and use EdgeD Cast to control YouTube in Safari or Chrome
+- Monitor your Mac’s performance
+- Create custom buttons and actions
+- Use built-in touch support after granting Input Monitoring and Accessibility permissions to EdgeD Agent
+
+**[Explore interactive demos and all features →](https://gutmann.app/en/edged/)** · [EdgeD auf Deutsch](https://gutmann.app/edged/)
 
 ## Downloads and release notes
 
-Visit [GitHub Releases](https://github.com/Shimakuchi/EdgeD/releases) to download EdgeD for Mac and read the release notes for each version.
+[Download EdgeD for Mac and read the release notes](https://github.com/Shimakuchi/EdgeD/releases) on GitHub. Requires macOS 14 or later.
 
-## Explore EdgeD
-
-Preview dashboard layouts and browse the available widgets on the product page.
-
-- [EdgeD for Mac (English)](https://gutmann.app/en/edged/)
-- [EdgeD für Mac (Deutsch)](https://gutmann.app/edged/)
+EdgeD is an independent project and is not affiliated with Corsair.
